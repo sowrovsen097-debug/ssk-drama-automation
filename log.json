@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "at": "2026-10-16T04:04:42+06:00",
-      "level": "error",
-      "text": "2026-10-16-facebook-1: ব্যর্থ — ERROR: [youtube] U5bnbWTtcwc: The page needs to be reloaded."
-    },
-    {
       "at": "2026-10-16T04:05:51+06:00",
       "level": "info",
       "text": "YouTube API দিয়ে তালিকা পাওয়া গেছে (https://youtube.com/@crimealert_4k/videos) — 300টি"
@@ -1999,6 +1994,11 @@
       "at": "2026-12-03T03:05:34+06:00",
       "level": "error",
       "text": "2026-12-03-facebook-1: ব্যর্থ — ডাউনলোড হচ্ছে না — কারণ: কুকি মৃত (ইউটিউব সেশন বাতিল করেছে), ভিডিও নয়। সমাধান: যে ব্রাউজারে ইউটিউবে লগইন করা আছে সেখান থেকে youtube.com-এর কুকি নতুন করে এক্সপোর্ট করে GitHub → Settings → Secrets and variables → Actions → YT_COOKIES পুরোটা বদলে বসাও। | কুকি + web: ERROR: [youtube] TsKbhZEmKNA: Requested format is not available. Use --list-formats for a list of avail"
+    },
+    {
+      "at": "2026-12-03T03:05:39+06:00",
+      "level": "info",
+      "text": "এই রানে 1টি স্লট হবে, বাকিটা পরের রানে (৩৫০ মিনিটের সীমা বাঁচাতে)"
     }
   ]
 }
