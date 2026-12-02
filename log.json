@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "at": "2026-10-16T04:02:28+06:00",
-      "level": "info",
-      "text": "YouTube API দিয়ে তালিকা পাওয়া গেছে (https://youtube.com/@admdindiancriminalminds-z6t/videos) — 300টি"
-    },
-    {
       "at": "2026-10-16T04:03:30+06:00",
       "level": "info",
       "text": "YouTube API দিয়ে তালিকা পাওয়া গেছে (https://youtube.com/@crimealert_4k/videos) — 300টি"
@@ -1999,6 +1994,11 @@
       "at": "2026-12-03T03:05:19+06:00",
       "level": "warn",
       "text": "ডাউনলোড চেষ্টা 1/4 ব্যর্থ (কুকি + web) — কুকি মৃত — ইউটিউব সেশন বাতিল করেছে: ERROR: [youtube] TsKbhZEmKNA: Requested format is not available. Use --list-formats for a list of available formats"
+    },
+    {
+      "at": "2026-12-03T03:05:22+06:00",
+      "level": "warn",
+      "text": "ডাউনলোড চেষ্টা 2/4 ব্যর্থ (কুকি + tv) — কুকি মৃত — ইউটিউব সেশন বাতিল করেছে: ERROR: [youtube] TsKbhZEmKNA: The page needs to be reloaded."
     }
   ]
 }
