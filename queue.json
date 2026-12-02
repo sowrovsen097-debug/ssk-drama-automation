@@ -1016,13 +1016,13 @@
   },
   "2026-12-03-facebook-1": {
     "key": "2026-12-03-facebook-1",
-    "state": "preparing",
+    "state": "failed",
     "platform": "facebook",
     "slot": 0,
     "date": "2026-12-03",
     "time": "10:00",
     "started_at": "2026-12-03T03:04:48+06:00",
-    "error": null,
+    "error": "ডাউনলোড হচ্ছে না — কারণ: কুকি মৃত (ইউটিউব সেশন বাতিল করেছে), ভিডিও নয়। সমাধান: যে ব্রাউজারে ইউটিউবে লগইন করা আছে সেখান থেকে youtube.com-এর কুকি নতুন করে এক্সপোর্ট করে GitHub → Settings → Secrets and variables → Actions → YT_COOKIES পুরোটা বদলে বসাও। | কুকি + web: ERROR: [youtube] TsKbhZEmKNA: Requested format is not available. Use --list-formats for a list of available formats | কুকি + tv: ERROR:",
     "edits": [
       "aspect_fit",
       "mirror",
@@ -1045,7 +1045,7 @@
       "crop_edges",
       "audio_fade"
     ],
-    "updated_at": "2026-12-03T03:05:06+06:00",
+    "updated_at": "2026-12-03T03:05:32+06:00",
     "source_id": "TsKbhZEmKNA",
     "source_url": "https://www.youtube.com/watch?v=TsKbhZEmKNA",
     "source_title": "Ek Kahani | Saas Bahu Aur Beti | Episode 716 | Hindi Show | Crime Alert #dangaltvshow #crime",
