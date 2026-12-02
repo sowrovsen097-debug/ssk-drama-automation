@@ -1979,6 +1979,11 @@
       "at": "2026-11-22T05:45:01+06:00",
       "level": "info",
       "text": "এই রানে 1টি স্লট হবে, বাকিটা পরের রানে (৩৫০ মিনিটের সীমা বাঁচাতে)"
+    },
+    {
+      "at": "2026-12-03T03:04:53+06:00",
+      "level": "info",
+      "text": "YouTube API দিয়ে তালিকা (https://youtube.com/@admdindiancriminalminds-z6t/videos) — 300টি"
     }
   ]
 }
