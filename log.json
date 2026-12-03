@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "at": "2026-10-16T04:11:23+06:00",
-      "level": "error",
-      "text": "2026-10-16-facebook-3: ব্যর্থ — ERROR: [youtube] B9ljTdH_FUg: The page needs to be reloaded."
-    },
-    {
       "at": "2026-10-16T04:11:27+06:00",
       "level": "warn",
       "text": "2026-10-16-youtube-1: 08:00 — মাত্র 3.8 ঘণ্টা বাকি; সর্বনিম্ন 6 ঘণ্টা আগে ঠিক করতে হবে"
@@ -1999,6 +1994,11 @@
       "at": "2026-12-04T02:07:29+06:00",
       "level": "warn",
       "text": "ডাউনলোড চেষ্টা 4/4 ব্যর্থ (কুকি ছাড়া) — ইউটিউব বট-চেক — ডেটাসেন্টার আইপি থেকে কুকি ছাড়া সম্ভব নয়: ERROR: [youtube] 8fRBEM7c4yw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-t"
+    },
+    {
+      "at": "2026-12-04T02:07:32+06:00",
+      "level": "error",
+      "text": "2026-12-04-facebook-1: ব্যর্থ — ডাউনলোড হচ্ছে না — কারণ: কুকি মৃত (ইউটিউব সেশন বাতিল করেছে), ভিডিও নয়। সমাধান: যে ব্রাউজারে ইউটিউবে লগইন করা আছে সেখান থেকে youtube.com-এর কুকি নতুন করে এক্সপোর্ট করে GitHub → Settings → Secrets and variables → Actions → YT_COOKIES পুরোটা বদলে বসাও। | কুকি + web: ERROR: [youtube] 8fRBEM7c4yw: Requested format is not available. Use --list-formats for a list of avail"
     }
   ]
 }
