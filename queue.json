@@ -1055,13 +1055,13 @@
   },
   "2026-12-04-facebook-1": {
     "key": "2026-12-04-facebook-1",
-    "state": "preparing",
+    "state": "failed",
     "platform": "facebook",
     "slot": 0,
     "date": "2026-12-04",
     "time": "10:00",
     "started_at": "2026-12-04T02:06:48+06:00",
-    "error": null,
+    "error": "ডাউনলোড হচ্ছে না — কারণ: কুকি মৃত (ইউটিউব সেশন বাতিল করেছে), ভিডিও নয়। সমাধান: যে ব্রাউজারে ইউটিউবে লগইন করা আছে সেখান থেকে youtube.com-এর কুকি নতুন করে এক্সপোর্ট করে GitHub → Settings → Secrets and variables → Actions → YT_COOKIES পুরোটা বদলে বসাও। | কুকি + web: ERROR: [youtube] 8fRBEM7c4yw: Requested format is not available. Use --list-formats for a list of available formats | কুকি + tv: ERROR:",
     "edits": [
       "aspect_fit",
       "mirror",
@@ -1084,7 +1084,7 @@
       "crop_edges",
       "audio_fade"
     ],
-    "updated_at": "2026-12-04T02:07:05+06:00",
+    "updated_at": "2026-12-04T02:07:30+06:00",
     "source_id": "8fRBEM7c4yw",
     "source_url": "https://www.youtube.com/watch?v=8fRBEM7c4yw",
     "source_title": "Ek Kahani | PATNI PARMESHWAR | Episode 718 | Hindi Show | Crime Alert #dangaltvshow #crime",
