@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "at": "2026-10-16T04:11:12+06:00",
-      "level": "info",
-      "text": "YouTube API দিয়ে তালিকা পাওয়া গেছে (https://youtube.com/@crimealert_4k/videos) — 300টি"
-    },
-    {
       "at": "2026-10-16T04:11:15+06:00",
       "level": "info",
       "text": "2026-10-16-facebook-3: সোর্স → जवान साली ने बुझाई जीजा की प्यास || Crime Patrol | क्राइमपेट (60.4 দিন পুরোনো)"
@@ -1999,6 +1994,11 @@
       "at": "2026-12-04T02:07:21+06:00",
       "level": "warn",
       "text": "ডাউনলোড চেষ্টা 2/4 ব্যর্থ (কুকি + tv) — কুকি মৃত — ইউটিউব সেশন বাতিল করেছে: ERROR: [youtube] 8fRBEM7c4yw: The page needs to be reloaded."
+    },
+    {
+      "at": "2026-12-04T02:07:27+06:00",
+      "level": "warn",
+      "text": "ডাউনলোড চেষ্টা 3/4 ব্যর্থ (কুকি + web_safari) — কুকি মৃত — ইউটিউব সেশন বাতিল করেছে: ERROR: [youtube] 8fRBEM7c4yw: Requested format is not available. Use --list-formats for a list of available formats"
     }
   ]
 }
