@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "at": "2026-10-16T04:15:45+06:00",
-      "level": "info",
-      "text": "YouTube API দিয়ে তালিকা পাওয়া গেছে (https://youtube.com/@apradhkijaanch/videos) — 268টি"
-    },
-    {
       "at": "2026-10-16T04:15:47+06:00",
       "level": "warn",
       "text": "YouTube API তালিকা ব্যর্থ (https://youtube.com/@alert100hindiwebseries/videos): YouTube API playlistItems 404: { \"error\": { \"code\": 404, \"message\": \"The playlist identified with the request's \\u003ccode\\u003eplaylistId\\u003c/code\\u003e para"
@@ -1999,6 +1994,11 @@
       "at": "2026-12-16T01:12:25+06:00",
       "level": "warn",
       "text": "ডাউনলোড চেষ্টা 2/4 ব্যর্থ (কুকি + tv) — কুকি মৃত — ইউটিউব সেশন বাতিল করেছে: ERROR: [youtube] OqD4Ua4on_k: Requested format is not available. Use --list-formats for a list of available formats"
+    },
+    {
+      "at": "2026-12-16T01:12:29+06:00",
+      "level": "warn",
+      "text": "ডাউনলোড চেষ্টা 3/4 ব্যর্থ (কুকি + web_safari) — কুকি মৃত — ইউটিউব সেশন বাতিল করেছে: ERROR: [youtube] OqD4Ua4on_k: Requested format is not available. Use --list-formats for a list of available formats"
     }
   ]
 }
