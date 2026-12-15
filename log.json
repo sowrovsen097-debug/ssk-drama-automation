@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "at": "2026-10-16T04:13:40+06:00",
-      "level": "error",
-      "text": "2026-10-16-youtube-1: ব্যর্থ — ERROR: [youtube] -adBiD0TDMY: The page needs to be reloaded."
-    },
-    {
       "at": "2026-10-16T04:14:43+06:00",
       "level": "info",
       "text": "YouTube API দিয়ে তালিকা পাওয়া গেছে (https://youtube.com/@crimealertbharat-u5w/videos) — 177টি"
@@ -1999,6 +1994,11 @@
       "at": "2026-12-16T01:12:19+06:00",
       "level": "warn",
       "text": "কুকি যাচাই: কুকি মৃত ❌ — YT_COOKIES নতুন করে বসাতে হবে"
+    },
+    {
+      "at": "2026-12-16T01:12:21+06:00",
+      "level": "warn",
+      "text": "ডাউনলোড চেষ্টা 1/4 ব্যর্থ (কুকি + web) — কুকি মৃত — ইউটিউব সেশন বাতিল করেছে: ERROR: [youtube] OqD4Ua4on_k: Requested format is not available. Use --list-formats for a list of available formats"
     }
   ]
 }
