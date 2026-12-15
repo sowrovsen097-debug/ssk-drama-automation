@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "at": "2026-10-16T04:15:48+06:00",
-      "level": "warn",
-      "text": "স্ক্যান সতর্কতা: https://youtube.com/@alert100hindiwebseries: তালিকা খালি"
-    },
-    {
       "at": "2026-10-16T04:15:51+06:00",
       "level": "info",
       "text": "2026-10-16-youtube-2: সোর্স → नई दुल्हन का ऐसा राज़ खुला कि पूरा परिवार रह गया हैरान!| Tru (61.7 দিন পুরোনো)"
@@ -1999,6 +1994,11 @@
       "at": "2026-12-16T01:12:32+06:00",
       "level": "warn",
       "text": "ডাউনলোড চেষ্টা 4/4 ব্যর্থ (কুকি ছাড়া) — ইউটিউব বট-চেক — ডেটাসেন্টার আইপি থেকে কুকি ছাড়া সম্ভব নয়: ERROR: [youtube] OqD4Ua4on_k: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-t"
+    },
+    {
+      "at": "2026-12-16T01:12:34+06:00",
+      "level": "error",
+      "text": "2026-12-16-facebook-1: ব্যর্থ — ডাউনলোড হচ্ছে না — কারণ: কুকি মৃত (ইউটিউব সেশন বাতিল করেছে), ভিডিও নয়। সমাধান: যে ব্রাউজারে ইউটিউবে লগইন করা আছে সেখান থেকে youtube.com-এর কুকি নতুন করে এক্সপোর্ট করে GitHub → Settings → Secrets and variables → Actions → YT_COOKIES পুরোটা বদলে বসাও। | কুকি + web: ERROR: [youtube] OqD4Ua4on_k: Requested format is not available. Use --list-formats for a list of avail"
     }
   ]
 }
