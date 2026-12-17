@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "at": "2026-10-16T10:02:12+06:00",
-      "level": "warn",
-      "text": "ডাউনলোড চেষ্টা 1/3 ব্যর্থ (default,web): ERROR: [youtube] dKLqf0it6R0: The page needs to be reloaded."
-    },
-    {
       "at": "2026-10-16T10:02:15+06:00",
       "level": "warn",
       "text": "ডাউনলোড চেষ্টা 2/3 ব্যর্থ (web,mweb): ERROR: [youtube] dKLqf0it6R0: Requested format is not available. Use --list-formats for a list of available formats"
@@ -1999,6 +1994,11 @@
       "at": "2026-12-18T04:42:43+06:00",
       "level": "error",
       "text": "2026-12-18-facebook-1: ব্যর্থ — ডাউনলোড হচ্ছে না — কারণ: কুকি মৃত (ইউটিউব সেশন বাতিল করেছে), ভিডিও নয়। সমাধান: যে ব্রাউজারে ইউটিউবে লগইন করা আছে সেখান থেকে youtube.com-এর কুকি নতুন করে এক্সপোর্ট করে GitHub → Settings → Secrets and variables → Actions → YT_COOKIES পুরোটা বদলে বসাও। | কুকি + web: ERROR: [youtube] XVJ8nT3NCHk: Requested format is not available. Use --list-formats for a list of avail"
+    },
+    {
+      "at": "2026-12-18T04:42:47+06:00",
+      "level": "info",
+      "text": "এই রানে 1টি স্লট হবে, বাকিটা পরের রানে (৩৫০ মিনিটের সীমা বাঁচাতে)"
     }
   ]
 }
