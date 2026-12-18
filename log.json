@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "at": "2026-10-16T10:02:17+06:00",
-      "level": "warn",
-      "text": "ডাউনলোড চেষ্টা 3/3 ব্যর্থ (tv_embedded,android,ios): ERROR: [youtube] dKLqf0it6R0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-t"
-    },
-    {
       "at": "2026-10-16T10:02:20+06:00",
       "level": "error",
       "text": "2026-10-16-facebook-1: ব্যর্থ — ডাউনলোড কোনো ক্লায়েন্টেই হয়নি — YT_COOKIES নতুন করে নাও: default,web: ERROR: [youtube] dKLqf0it6R0: The page needs to be reloaded. | web,mweb: ERROR: [youtube] dKLqf0it6R0: Requested format is not available. Use --list-formats for a list of available formats | tv_embedded,android,ios: ERROR: [youtube] dKLqf0it6R0: Sign in to confirm you’re not a bot. Use --cookies"
@@ -1999,6 +1994,11 @@
       "at": "2026-12-19T04:40:36+06:00",
       "level": "warn",
       "text": "2026-12-19-facebook-1: 10:00 — মাত্র 5.3 ঘণ্টা বাকি; সর্বনিম্ন 6 ঘণ্টা আগে ঠিক করতে হবে"
+    },
+    {
+      "at": "2026-12-19T04:40:42+06:00",
+      "level": "warn",
+      "text": "YouTube API তালিকা ব্যর্থ (https://youtube.com/@crimealert_4k/videos): YouTube API playlistItems 500: { \"error\": { \"code\": 500, \"message\": \"Internal error encountered.\", \"errors\": [ { \"message\": \"Internal error encountered.\", \"doma"
     }
   ]
 }
