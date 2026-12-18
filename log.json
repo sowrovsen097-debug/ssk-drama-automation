@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "at": "2026-10-16T15:19:32+06:00",
-      "level": "info",
-      "text": "YouTube API দিয়ে তালিকা (https://youtube.com/@crimealert_4k/videos) — 300টি"
-    },
-    {
       "at": "2026-10-16T15:19:37+06:00",
       "level": "info",
       "text": "YouTube API দিয়ে তালিকা (https://youtube.com/@crimealert/videos) — 300টি"
@@ -1999,6 +1994,11 @@
       "at": "2026-12-19T04:41:37+06:00",
       "level": "warn",
       "text": "কুকি যাচাই: কুকি মৃত ❌ — YT_COOKIES নতুন করে বসাতে হবে"
+    },
+    {
+      "at": "2026-12-19T04:41:39+06:00",
+      "level": "warn",
+      "text": "ডাউনলোড চেষ্টা 1/4 ব্যর্থ (কুকি + web) — কুকি মৃত — ইউটিউব সেশন বাতিল করেছে: ERROR: [youtube] OpS6et7u4ig: Requested format is not available. Use --list-formats for a list of available formats"
     }
   ]
 }
