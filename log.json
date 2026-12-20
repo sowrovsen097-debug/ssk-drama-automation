@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "at": "2026-10-17T08:58:39+06:00",
-      "level": "warn",
-      "text": "কুকি যাচাই: কুকি মৃত ❌ — YT_COOKIES নতুন করে বসাতে হবে"
-    },
-    {
       "at": "2026-10-17T08:58:42+06:00",
       "level": "warn",
       "text": "ডাউনলোড চেষ্টা 1/4 ব্যর্থ (কুকি + web) — কুকি মৃত — ইউটিউব সেশন বাতিল করেছে: ERROR: [youtube] RotqY7BjHX4: Requested format is not available. Use --list-formats for a list of available formats"
@@ -1999,6 +1994,11 @@
       "at": "2026-12-21T04:11:51+06:00",
       "level": "warn",
       "text": "কুকি যাচাই: কুকি মৃত ❌ — YT_COOKIES নতুন করে বসাতে হবে"
+    },
+    {
+      "at": "2026-12-21T04:11:54+06:00",
+      "level": "warn",
+      "text": "ডাউনলোড চেষ্টা 1/4 ব্যর্থ (কুকি + web) — কুকি মৃত — ইউটিউব সেশন বাতিল করেছে: ERROR: [youtube] ja5EnerWB88: Requested format is not available. Use --list-formats for a list of available formats"
     }
   ]
 }
