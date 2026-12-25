@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:22:37+06:00",
+  "updated_at": "2026-12-26T05:22:43+06:00",
   "paused": false,
   "counts": {
     "pending": 1,
@@ -1453,7 +1453,7 @@
   },
   "progress": {
     "stage": "রাতের এডিটিং শেষ",
-    "updated_at": "2026-12-25T05:23:53+06:00"
+    "updated_at": "2026-12-26T05:22:41+06:00"
   },
   "drive": {
     "error": "Drive টোকেন পাওয়া গেল না: {'error': 'invalid_grant', 'error_description': 'Bad Request'}"
