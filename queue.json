@@ -1445,13 +1445,13 @@
   },
   "2026-12-27-facebook-1": {
     "key": "2026-12-27-facebook-1",
-    "state": "preparing",
+    "state": "failed",
     "platform": "facebook",
     "slot": 0,
     "date": "2026-12-27",
     "time": "10:00",
     "started_at": "2026-12-27T04:40:01+06:00",
-    "error": null,
+    "error": "ডাউনলোড হচ্ছে না — কারণ: কুকি মৃত (ইউটিউব সেশন বাতিল করেছে), ভিডিও নয়। সমাধান: যে ব্রাউজারে ইউটিউবে লগইন করা আছে সেখান থেকে youtube.com-এর কুকি নতুন করে এক্সপোর্ট করে GitHub → Settings → Secrets and variables → Actions → YT_COOKIES পুরোটা বদলে বসাও। | কুকি + web: ERROR: [youtube] tWbZh1kboAU: Requested format is not available. Use --list-formats for a list of available formats | কুকি + tv: ERROR:",
     "edits": [
       "aspect_fit",
       "mirror",
@@ -1474,7 +1474,7 @@
       "crop_edges",
       "audio_fade"
     ],
-    "updated_at": "2026-12-27T04:40:15+06:00",
+    "updated_at": "2026-12-27T04:40:39+06:00",
     "source_id": "tWbZh1kboAU",
     "source_url": "https://www.youtube.com/watch?v=tWbZh1kboAU",
     "source_title": "Ek Kahani | LAKHPATI NAUKRANI | Episode 603 | Hindi Show | Crime Alert #dangaltvshow #crime",
