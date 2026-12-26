@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "at": "2026-10-20T04:51:44+06:00",
-      "level": "info",
-      "text": "এই রানে 1টি স্লট হবে, বাকিটা পরের রানে (৩৫০ মিনিটের সীমা বাঁচাতে)"
-    },
-    {
       "at": "2026-10-21T04:10:49+06:00",
       "level": "warn",
       "text": "2026-10-21-facebook-1: 10:00 — মাত্র 5.8 ঘণ্টা বাকি; সর্বনিম্ন 6 ঘণ্টা আগে ঠিক করতে হবে"
@@ -1999,6 +1994,11 @@
       "at": "2026-12-27T04:40:37+06:00",
       "level": "warn",
       "text": "ডাউনলোড চেষ্টা 4/4 ব্যর্থ (কুকি ছাড়া) — ইউটিউব বট-চেক — ডেটাসেন্টার আইপি থেকে কুকি ছাড়া সম্ভব নয়: ERROR: [youtube] tWbZh1kboAU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-t"
+    },
+    {
+      "at": "2026-12-27T04:40:40+06:00",
+      "level": "error",
+      "text": "2026-12-27-facebook-1: ব্যর্থ — ডাউনলোড হচ্ছে না — কারণ: কুকি মৃত (ইউটিউব সেশন বাতিল করেছে), ভিডিও নয়। সমাধান: যে ব্রাউজারে ইউটিউবে লগইন করা আছে সেখান থেকে youtube.com-এর কুকি নতুন করে এক্সপোর্ট করে GitHub → Settings → Secrets and variables → Actions → YT_COOKIES পুরোটা বদলে বসাও। | কুকি + web: ERROR: [youtube] tWbZh1kboAU: Requested format is not available. Use --list-formats for a list of avail"
     }
   ]
 }
