@@ -1484,13 +1484,13 @@
   },
   "2026-12-28-facebook-1": {
     "key": "2026-12-28-facebook-1",
-    "state": "preparing",
+    "state": "failed",
     "platform": "facebook",
     "slot": 0,
     "date": "2026-12-28",
     "time": "10:00",
     "started_at": "2026-12-28T04:48:40+06:00",
-    "error": null,
+    "error": "ডাউনলোড হচ্ছে না — কারণ: কুকি মৃত (ইউটিউব সেশন বাতিল করেছে), ভিডিও নয়। সমাধান: যে ব্রাউজারে ইউটিউবে লগইন করা আছে সেখান থেকে youtube.com-এর কুকি নতুন করে এক্সপোর্ট করে GitHub → Settings → Secrets and variables → Actions → YT_COOKIES পুরোটা বদলে বসাও। | কুকি + web: ERROR: [youtube] uJ_vMZH5K58: Requested format is not available. Use --list-formats for a list of available formats | কুকি + tv: ERROR:",
     "edits": [
       "aspect_fit",
       "mirror",
@@ -1513,7 +1513,7 @@
       "crop_edges",
       "audio_fade"
     ],
-    "updated_at": "2026-12-28T04:48:59+06:00",
+    "updated_at": "2026-12-28T04:49:24+06:00",
     "source_id": "uJ_vMZH5K58",
     "source_url": "https://www.youtube.com/watch?v=uJ_vMZH5K58",
     "source_title": "💔 सौतेले बाप ने पैसों के लिए बेटी को बेचा | Crime Alert 4K | Full Episode | Dangal 2",
